@@ -1,0 +1,33 @@
+h1{
+    font-size: 60px;
+    font-weight: 700;
+    color: blueviolet;
+}
+.wrapper{
+
+}
+.left{  width: 50%;
+    height: 100px;
+    background-color: yellow;
+    float: left;
+
+}
+.right{ width: 50%;
+    height: 100px;
+    background-color: yellowgreen;
+float: right;
+}
+.box {
+    height: 100px;
+    background-color: red;
+    margin: 20px;
+}
+.wrapper{
+    width: 230px;
+    height: 220px;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
